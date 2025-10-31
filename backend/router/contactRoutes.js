@@ -1,0 +1,9 @@
+// routes/contactRoutes.js
+import express from "express";
+import { contact } from "../controllers/contactcontroller.js";
+
+const router = express.Router();
+
+router.post("/contact", contact);
+
+export default router;
